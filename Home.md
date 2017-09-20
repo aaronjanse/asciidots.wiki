@@ -12,4 +12,8 @@ AsciiDots variants:
 - [aaronduino/marble-complete](https://github.com/aaronduino/marble-complete)
   Simulate Turing-complete marble towers using modified AsciiDots syntax.
 
-Feel free to edit this wiki or open an issue if you create a project using AsciiDots.
+Misc:
+- [francois2metz/docker-asciidots](https://github.com/francois2metz/docker-asciidots)
+  Run AsciiDots in a docker container
+
+Feel free to edit this wiki or open an issue if you create a project using/for AsciiDots.
