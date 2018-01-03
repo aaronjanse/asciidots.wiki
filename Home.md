@@ -19,6 +19,8 @@ Welcome to the AsciiDots wiki
 **Alternate AsciiDots implementations**:
 - [kqo/asciidots-sharp](https://github.com/kqo/asciidots-sharp)
   C# AsciiDots implementation
+- [kqo/asciidots](https://github.com/kqo/asciidots)
+  C++ AsciiDots implementation
 
 **Misc**:
 - [francois2metz/docker-asciidots](https://github.com/francois2metz/docker-asciidots)
